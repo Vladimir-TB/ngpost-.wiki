@@ -6,6 +6,12 @@ Welkom bij de gebruikerswiki van **ngPost+**, de Windows-versie op basis van de 
 
 [Download de installer of portable](https://github.com/Vladimir-TB/ngpost-/releases/tag/v5.1.2). Beide bevatten dezelfde app en zijn niet digitaal ondertekend.
 
+## Wegwijs
+
+- [Werking van de app](Werking-van-de-app): installeren, servers instellen, posten, batches, monitoring, kleuren en bijwerken.
+- [Geschiedenis](Geschiedenis): de oorspronkelijke ngPost, deze Windows-fork en de stappen naar 5.1.2.
+- [Laatste verbeteringen](Laatste-verbeteringen): nieuwe functies, opgeloste problemen en uitgevoerde controles.
+
 ## Snel beginnen
 
 1. Installeer de app of pak de volledige portable ZIP uit.
